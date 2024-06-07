@@ -10,4 +10,4 @@ Samenwerk indicatoren:
 3. leg uit waarom dit passende bewijslast is:
 - leg uit hoe het te maken heeft met de gedragsindicator
 - verwijs naar de betreffende links en/of/ files
-4. wat is mijn leervraag? (concrete vraag)
+4. wat is mijn leervraag? (concrete vraag) (waar kan je de volgende keer aan werken?)

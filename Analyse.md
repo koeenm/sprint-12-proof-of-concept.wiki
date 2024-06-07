@@ -2,7 +2,7 @@
 
 Deze sprint werk ik met een nieuwe opdrachtgever: [Future Ready Design](https://www.futureready.design/projects/accessdash). 
 
-Ik moet een AccessDash maken. Dit betekend dat ik mijn doelgroep inzichten laat zien om hun website te verbeteren. Dit is de core functionaliteit van mijn website.
+Ik moet een AccessDash maken. Dit betekend dat ik mijn doelgroep inzichten laat zien om hun website te verbeteren. Dit is de core functionaliteit van mijn website. Dus ter verduidelijking, dit zijn de resultaten uit de test. Je kan op deze pagina NIET iets laten testen.
 
 De doelgroep zijn agencies, of mensen die interesse hebben in digitale toegankelijkheid.
 

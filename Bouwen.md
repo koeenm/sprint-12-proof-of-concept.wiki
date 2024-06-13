@@ -37,3 +37,99 @@ Maar dat is lelijk en ook vrij onduidelijk
             <a href="?month=06">></a>
         </div>
 ```
+
+# Partials
+
+Om overzichtelijker te kunnen werken maak ik nadat ik klaar ben met een stuk, of een section, een partial aan. Dan heb ik een minder lang bestand waar ik mee werk en kan ik alles opdelen in aparte bestanden. Ik maak er pas een partial van wanneer het hele stuk af is.
+
+``` html
+<%- include('./partials/autoscanresult') %>
+
+<%- include('./partials/blocks') %>
+
+        <section class="foutmeldingen">
+        <h3>Soorten foutmeldingen</h3>
+        <div>
+```
+
+Hier is te zien dat ik al twee partials heb. Een partial voor de automatische scan resultaat en eentje voor de blokken met de foutmeldingen. Ik ben op het moment nog niet klaar met de foutmeldingen section dus heb ik er nog geen partial van gemaakt.
+
+# Grafieken
+
+Op de pagina moeten verschillende grafieken komen. Een donut grafiek, een bar grafiek en een lijnen grafiek of hoe je dat ook noemt. Ik heb nog nooit eerder met grafieken gewerkt in html dus dit is allemaal nieuwe. Afgelopen maandag heeft Dorien tijdens de college live laten zien hoe je een grafiek kan implementeren in je website. 
+
+Ze maakte gebruik van [chartjs](chartjs.org). Het werkt heel simpel. Op de site staat een stuk code:
+
+``` html
+<div>
+  <canvas id="myChart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+  const ctx = document.getElementById('myChart');
+
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Red', 'Blue', 'Yellow', 'Green', 'Purple', 'Orange'],
+      datasets: [{
+        label: '# of Votes',
+        data: [12, 19, 3, 5, 2, 3],
+        borderWidth: 1
+      }]
+    },
+    options: {
+      scales: {
+        y: {
+          beginAtZero: true
+        }
+      }
+    }
+  });
+</script>
+```
+
+En de code staat daar ook uitgelegd. Ik vind de code sowieso niet zo heel moeilijk te begrijpen maar de uitleg staat er alsnog. 
+
+Met dit stuk code kan je dus nu aan de gang.
+
+Mijn aller eerste doel is nu om deze donut grafiek na te maken:
+
+![image](https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/e03486fa-22b7-44d1-a4fb-ed2c206b0a52)
+
+Het belangrijkste is om de score te weergeven. Dit is dynamische data dus schrijf ik hier de volgende code voor: 
+
+``` js
+const score = <%= scanDetail.score %>;
+```
+
+Als eerste schrijf ik een const voor de dynamische data code. Dit scheelt mij later schrijf werk.
+
+``` js
+data: [score, 100 - score],
+```
+
+Hierna schrijf ik bij 'data' de score. Dus eigenlijk schrijf ik daar <%= scanDetail.score %>, wat dus data is dat uit de database komt.
+
+Hierna komt er nog 100 - score. Omdat ik wil dat de cirkel word rond gemaakt. 
+
+
+Hierna heb ik de grafiek nog wat extra styling mee gegeven om de kleur en de look van de grafiek te proberen te repliceren:
+
+``` js
+backgroundColor: ['#FF9800', '#FFE0B3'],
+                    borderWidth: 0.25,
+                    borderRadius: [10, 0],
+                }]
+            },
+            options: {
+                cutout: '70%',
+```
+
+Nu heb ik dit:
+
+![image](https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/ef09570a-a479-4902-8da4-654f176b4455)
+
+Ik moet er alleen nog even achter komen hoe ik de score % nog in de grafiek krijg maar daar ga ik mij later op focussen.

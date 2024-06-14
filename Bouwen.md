@@ -140,7 +140,7 @@ Het is de bedoeling dat de website niet werkt wanneer de breedte van je scherm k
 
 Door middel van een media query heb ik de error state laten tonen. 
 
-``` html
+``` css
 .error-message {
     display: none;
   }

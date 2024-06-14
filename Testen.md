@@ -2,7 +2,7 @@
 
 ## Testplan
 
-1. Maak een lijst met taken die je wilt testen
+1. [Maak een lijst met taken die je wilt testen](https://github.com/koeenm/sprint-12-proof-of-concept/wiki/Testen#lijst-met-taken)
 2. Verander de taken in scenario's
 3. Test met gebruikers
 4. Bespreek de testresultaten

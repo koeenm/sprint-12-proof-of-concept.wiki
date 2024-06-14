@@ -31,8 +31,8 @@ Ook keken we nog extra naar de de grafiek daaronder. Dit is een bar graph en ik 
 
 Before:
 
-<img width=500 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/bd6dcfb3-6f86-49ea-8171-98e8320fbe3b">
-<img width=500 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/2306b2bc-f9d8-41f2-bbb6-187df6e3e5dc">
+<img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/bd6dcfb3-6f86-49ea-8171-98e8320fbe3b">
+<img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/2306b2bc-f9d8-41f2-bbb6-187df6e3e5dc">
 
 ``` js
                 scales: {
@@ -44,8 +44,8 @@ Before:
 
 After:
 
-<img width=500 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/d6db98ac-59ca-49b1-bc89-8aa615c00d33">
-<img width=500 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/f7f3671e-aed4-44a0-b88c-94361a255970">
+<img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/d6db98ac-59ca-49b1-bc89-8aa615c00d33">
+<img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/f7f3671e-aed4-44a0-b88c-94361a255970">
 
 ``` js
                 scales: {

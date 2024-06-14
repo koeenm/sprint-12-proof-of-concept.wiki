@@ -9,12 +9,12 @@
 
 ### Lijst met taken
 
-1. Kom achter de testresultaten van je website.
+1. Kom achter de score van de testresultaat van je website.
 2. Kom er achter hoeveel contrastfouten er op je website zijn gevonden. 
 
 ### Scenario's
 
-1. Je hebt je website laten testen bij Future Ready Design en bent benieuwd naar de testresultaten van je website.
+1. Je hebt je website laten testen bij Future Ready Design en bent benieuwd naar de score van je testresultaat van je website.
 1. Je hebt je website laten testen bij Future Ready Design en bent benieuwd hoeveel contrastfouten er op je website zijn gevonden.
 
 ### Test met gebruikers

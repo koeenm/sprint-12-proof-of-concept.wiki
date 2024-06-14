@@ -133,3 +133,46 @@ Nu heb ik dit:
 ![image](https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/ef09570a-a479-4902-8da4-654f176b4455)
 
 Ik moet er alleen nog even achter komen hoe ik de score % nog in de grafiek krijg maar daar ga ik mij later op focussen.
+
+# Error state
+
+Het is de bedoeling dat de website niet werkt wanneer de breedte van je scherm kleiner is dan 900px. Er is een voorbeeld gegeven als error state wanneer je scherm wel kleiner is dan 900px. 
+
+Door middel van een media query heb ik de error state laten tonen. 
+
+``` html
+.error-message {
+    display: none;
+  }
+
+.main-content {
+    display: block;
+}
+
+@media only screen and (max-width: 900px) {
+    .error-message {
+        display: flex;
+    }
+
+    .main-content {
+        display: none;
+    }
+```
+
+In mijn ejs heb ik alle content in de 'main-content' div gedaan. Zodat de grafieken en andere content op mijn pagina in een class weg kunnen worden gestopt. Mijn error state heb ik in een andere div gezet 'error-message'
+
+``` html
+  <div class="error-message">
+    <img src="images/screensize.png" alt="screen is not big enough">
+    <h2>Je scherm is te klein</h2>
+    <p>AccessDash vereist een minimale schermbreedte van 900px</p>
+  </div>
+```
+
+``` html
+  <div class="main-content">
+    <section class="heading">
+
+    </section>
+  </div>
+```

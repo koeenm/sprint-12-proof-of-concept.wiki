@@ -31,6 +31,8 @@ Ook keken we nog extra naar de de grafiek daaronder. Dit is een bar graph en ik 
 
 ### Wat heb ik hiermee gedaan?
 
+Hier onder zijn de before en after van de verandering van de feedback op de grafiek te zien. De bovenste twee afbeeldingen zijn twee verschillende test resultaten, en daaronder zijn dezelfde resultaten, maar dan zonder een maximale value voor y. Ik heb twee verschillende testresultaten gebruikt, zodat het verschil goed te zien is
+
 Before:
 
 <img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/bd6dcfb3-6f86-49ea-8171-98e8320fbe3b">
@@ -56,5 +58,7 @@ After:
                   }
 ```
 
-Alleen wil ik nog even zoeken hoe ik kan veranderen dat er geen halve fouten worden weergeven en Ryan vond het beter als de bar niet tot de top van de grafiek rijkt. Omdat het nu lijkt alsof de grafiek niet groot genoeg is voor de bars.
+Alleen wil ik nog even zoeken hoe ik kan veranderen dat er geen halve fouten worden weergeven en Ryan vond het beter als de bar niet tot de top van de grafiek rijkt. Omdat het nu lijkt alsof de grafiek niet groot genoeg is voor de bars. 
+
+Dat is alweer nieuwe feedback op de aanpassing uit de test waarmee ik weer aan de slag kan.
 

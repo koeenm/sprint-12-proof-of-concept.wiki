@@ -1,5 +1,7 @@
 # PE
 
+## Opbouw html
+
 Dit project kan vrij complex worden, door het gebruik van grafieken, en dat ik moet kunnen navigeren tussen verschillende datasets. Daarom is het belangrijk om een goede basis te hebben met betrekking tot semantische html. In mijn schetsen heb ik al besloten wat voor elementen ik wil gebruiken om deze basis zo goed gestructureerd mogelijk te bouwen. 
 
 ``` html 
@@ -17,6 +19,8 @@ Dit project kan vrij complex worden, door het gebruik van grafieken, en dat ik m
 Ik geef alle verschillende onderdelen op de pagina een section, die in een main zijn omwikkeld.
 
 Daarna ben ik deze sections headings gaan geven. De top section geef ik een h1. In de schetsen is duidelijke hierarchie te vinden tussen de kopteksten. Dus was dit makkelijk te beslissen. De tabel onder te top section had een iets minder grote titel dan de h1, maar nog steeds groter dan de overige titels. Deze heb ik dus onderverdeeld tussen h2 en h3.
+
+## Navigatie
 
 Hierna heb ik gekeken naar de navigatie rechtsboven,
 
@@ -56,7 +60,11 @@ Hier is te zien dat ik al twee partials heb. Een partial voor de automatische sc
 
 # Grafieken
 
+## Soorten grafieken
+
 Op de pagina moeten verschillende grafieken komen. Een donut grafiek, een bar grafiek en een lijnen grafiek of hoe je dat ook noemt. Ik heb nog nooit eerder met grafieken gewerkt in html dus dit is allemaal nieuwe. Afgelopen maandag heeft Dorien tijdens de college live laten zien hoe je een grafiek kan implementeren in je website. 
+
+## College uitleg van Dorien
 
 Ze maakte gebruik van [chartjs](chartjs.org). Het werkt heel simpel. Op de site staat een stuk code:
 
@@ -99,6 +107,8 @@ Mijn aller eerste doel is nu om deze donut grafiek na te maken:
 
 ![image](https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/e03486fa-22b7-44d1-a4fb-ed2c206b0a52)
 
+## Dynamische data toevoegen
+
 Het belangrijkste is om de score te weergeven. Dit is dynamische data dus schrijf ik hier de volgende code voor: 
 
 ``` js
@@ -115,6 +125,7 @@ Hierna schrijf ik bij 'data' de score. Dus eigenlijk schrijf ik daar <%= scanDet
 
 Hierna komt er nog 100 - score. Omdat ik wil dat de cirkel word rond gemaakt. 
 
+## Styling
 
 Hierna heb ik de grafiek nog wat extra styling mee gegeven om de kleur en de look van de grafiek te proberen te repliceren:
 
@@ -134,6 +145,8 @@ Nu heb ik dit:
 
 Ik moet er alleen nog even achter komen hoe ik de score % nog in de grafiek krijg maar daar ga ik mij later op focussen.
 
+## Andere soorten grafieken
+
 Tijdens het college kreeg ik uitleg over de 'bar graph'. Ik had alleen niet alleen een bar graph nodig, maar ook een donut graph en een line graph. Ik moest zelf even onderzoek doen hoe ik dit voor elkaar kon krijgen. Maar op de site van graph.js staat een duidelijke uitleg en ik kon daardoor met een makkelijke aanpassing de grafiek al veranderen: 
 
 ``` html
@@ -145,6 +158,8 @@ Tijdens het college kreeg ik uitleg over de 'bar graph'. Ik had alleen niet alle
   new Chart(lineGraph, {
 	       type: 'line',
 ```
+
+### Meerdere grafieken in een project
 
 Eerst werkte een tweede grafiek in mijn project niet. En ik kon er even niet achter komen waardoor dat kwam. Maar dit komt doordat ik elke grafiek een eigen id moet meegeven. Dat is best wel logisch. Dit heb ik als volgt opgelost:
 
@@ -163,6 +178,8 @@ Hier laat ik dus zien dat de de bijbehorende id van het canvas anders moet zijn 
 # Error state
 
 Het is de bedoeling dat de website niet werkt wanneer de breedte van je scherm kleiner is dan 900px. Er is een voorbeeld gegeven als error state wanneer je scherm wel kleiner is dan 900px. 
+
+## Media query
 
 Door middel van een media query heb ik de error state laten tonen. 
 
@@ -184,6 +201,8 @@ Door middel van een media query heb ik de error state laten tonen.
         display: none;
     }
 ```
+
+## Error en zero state
 
 In mijn ejs heb ik alle content in de 'main-content' div gedaan. Zodat de grafieken en andere content op mijn pagina in een class weg kunnen worden gestopt. Mijn error state heb ik in een andere div gezet 'error-message'
 

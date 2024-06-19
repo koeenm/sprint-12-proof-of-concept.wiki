@@ -134,6 +134,32 @@ Nu heb ik dit:
 
 Ik moet er alleen nog even achter komen hoe ik de score % nog in de grafiek krijg maar daar ga ik mij later op focussen.
 
+Tijdens het college kreeg ik uitleg over de 'bar graph'. Ik had alleen niet alleen een bar graph nodig, maar ook een donut graph en een line graph. Ik moest zelf even onderzoek doen hoe ik dit voor elkaar kon krijgen. Maar op de site van graph.js staat een duidelijke uitleg en ik kon daardoor met een makkelijke aanpassing de grafiek al veranderen: 
+
+``` html
+  new Chart(barChart, {
+	          type: 'bar',
+```
+
+``` html
+  new Chart(lineGraph, {
+	       type: 'line',
+```
+
+Eerst werkte een tweede grafiek in mijn project niet. En ik kon er even niet achter komen waardoor dat kwam. Maar dit komt doordat ik elke grafiek een eigen id moet meegeven. Dat is best wel logisch. Dit heb ik als volgt opgelost:
+
+``` html
+	        <canvas id="bar-chart"></canvas>
+	        const barChart = document.getElementById('bar-chart');
+```
+
+``` html
+                <canvas id="line-chart"></canvas>
+                const lineGraph = document.getElementById('line-chart');
+```
+
+Hier laat ik dus zien dat de de bijbehorende id van het canvas anders moet zijn bij elke nieuwe grafiek.
+
 # Error state
 
 Het is de bedoeling dat de website niet werkt wanneer de breedte van je scherm kleiner is dan 900px. Er is een voorbeeld gegeven als error state wanneer je scherm wel kleiner is dan 900px. 

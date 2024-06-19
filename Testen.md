@@ -29,6 +29,8 @@ Hierna keek hij naar scenario 2, waar hij moest zoeken hoeveel contrastfouten er
 
 Ook keken we nog extra naar de de grafiek daaronder. Dit is een bar graph en ik had deze een max aantal van 50 op de y-as meegegeven. Hierdoor zijn er maar hele kleine bars te zien wanneer er een goede score is behaald. Hij vond dit niet zo handig. Ik vroeg waarom niet en Ryan zei dat het nu bijna niet te zien is als je een paar fouten hebt. Ik veranderde dit dus snel in de code en liet de max aantal fouten op de y-as leeg zodat deze waarde veranderd op basis van de hoeveelheid fouten uit de test. Ryan vond dit een stuk duidelijker en makkelijker om te zien hoeveel fouten er waren.
 
+### Wat heb ik hiermee gedaan?
+
 Before:
 
 <img width=400 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/bd6dcfb3-6f86-49ea-8171-98e8320fbe3b">

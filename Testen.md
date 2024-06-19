@@ -57,8 +57,11 @@ After:
                     beginAtZero: true,
                   }
 ```
+Alleen wil ik nog even zoeken hoe ik kan veranderen dat er geen halve fouten worden weergeven en Ryan vond het beter als de bar niet tot de top van de grafiek reikt. Omdat het nu lijkt alsof de grafiek niet groot genoeg is voor de bars. 
 
-Alleen wil ik nog even zoeken hoe ik kan veranderen dat er geen halve fouten worden weergeven en Ryan vond het beter als de bar niet tot de top van de grafiek rijkt. Omdat het nu lijkt alsof de grafiek niet groot genoeg is voor de bars. 
+### Feedback op de aanpassing 
+
+Ik ben gelijk na deze verandering weer gaan kijken met Ryan of dit beter was. Ik vroeg dit aan hem en hij zei dat dit al een stuk duidelijker is, omdat de bars nu niet zo klein zijn. Al reiken de bars nu soms de top van de grafiek, waardoor het de indruk geeft dat de grafiek niet groot genoeg is.
 
 Dat is alweer nieuwe feedback op de aanpassing uit de test waarmee ik weer aan de slag kan.
 

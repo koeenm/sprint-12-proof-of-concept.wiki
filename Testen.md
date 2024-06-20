@@ -65,3 +65,31 @@ Ik ben gelijk na deze verandering weer gaan kijken met Ryan of dit beter was. Ik
 
 Dat is alweer nieuwe feedback op de aanpassing uit de test waarmee ik weer aan de slag kan.
 
+# Lighthouse Test
+
+## Toegankelijkheidstest
+
+Deze website is natuurlijk gemaakt om een pijling te verkrijgen van de toegankelijkheid van de klant zijn of haar website. Dan is het natuurlijk ook van groot belang om zelf een toegankelijke website hiervoor te hebben. Via de Lighthouse test op Google Chrome ben ik op een score van 100 gekregen:
+
+<img width=600 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/56e89994-5cf6-499d-8e47-b60ef67262e5">
+
+## Performancetest
+
+En op de performancetest heb ik een score van 99 gekregen:
+
+<img width=600 src="https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/332da94c-081d-45e2-aecf-b4415860ae7a">
+
+## Tab test
+
+Ik heb elk belangrijk onderdeel van de site een tabindex gegeven. Dan kan je alle essentiele resultaten van de test vinden. Nu werkt het alleen niet meer? Fix?
+
+# Html validator
+
+![image](https://github.com/koeenm/sprint-12-proof-of-concept/assets/144009715/dfdde77e-c22a-41e9-86c1-2fd79ddf853a)
+
+Ik heb twee resultaten gekregen uit de html validator.
+
+Ze zijn allebei makkelijk te fixen: in plaats van `<` te schrijven moet ik dit in code omzetten naar `&lt`. 
+
+En ik moet een heading geven aan de section voor `blocks` 
+

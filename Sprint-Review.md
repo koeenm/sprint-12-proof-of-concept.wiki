@@ -28,6 +28,19 @@ Ziet er goed uit. Fijn dat je de data hebt opgehaald.
 
 Je hebt laten zien hoe ver je bent gekomen en wat je nog meer had willen doen.  Tijdens het presenteren was je uitleg erg duidelijk.  Je vertelde hoe je de grafieken hebt gemaakt en de data hebt opgehaald.  
 
+## Mijn gegeven feedback
+
+### Feedback gegeven aan Jesse: 
+
+Je hebt je website gepresenteerd waarbij je de belangrijkste functies hebt laten zien. Ik vond dat je dit heel duidelijk over hebt gebracht. Je hebt uitgelegd dat je de grafieken via d3.js hebt gemaakt en hebt daarna wat code hiervan laten zien. Ook code van je server.js. Daarna liet je zien hoe de carousel werkte en hoe dit werkt wanneer er geen javascript aan staat.
+
+Het was allemaal heel duidelijk uitgelegd en het was te merken dat je je presentatie goed hebt voorbereid. Je articuleerde ook goed en de opdrachtgever was uitermate positief over je project
+
+### Feedback aan Rukiya
+
+Je hebt je website gepresenteerd waarbij je de belangrijkste functies hebt laten zien. Dit heb je heel duidelijk kunnen vertellen. Je hebt uitgelegd dat je de grafieken via Chart.js hebt gemaakt. Je hebt laten zien hoe je carousel werkt en hoe je website werkt wanneer javascript uit staat. Heel goed dat de knoppen van de carousel weggaan wanneer js uitstaat, en dat je duidelijk weet over te brengen dat de gebruiker moet swipen om door de carousel heen te kunnen navigeren.
+
+Het was allemaal heel duidelijk uitgelegd. Ik merkte dat de opdrachtgever erg positief was over je project en over je presentatie.
 
 
 

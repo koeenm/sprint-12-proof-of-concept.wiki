@@ -17,7 +17,7 @@ Future Ready Design ontwerpt producten die intuïtief, toegankelijk en inclusief
 
 Opdrachtomschrijving 
 
-Future ready design wilt een detail pagina voor een automatische toegankelijkheidsscan, zodat agency’s en andere mensen met websites zo makkelijk mogelijk een toegankelijkheidsscan kunnen doen en hier dit op hun website kunnen verbeteren. 
+Future ready design wilt een detail pagina voor een automatische toegankelijkheidsscan, zodat agency’s en andere mensen met websites zo makkelijk mogelijk een toegankelijkheidsscan kunnen doen en hier dit op hun website kunnen verbeteren. De toegankelijkheidsscan is geen optie, maar de resultaat hiervan wel!!
 
 Ontwikkel een detail pagina van een automatische toegankelijkheid scan. Op deze pagina zijn meerdere inzichten te zien.  Zoals de totaalscore van de toegankelijkheid van de pagina en de verschillende soorten errors op de pagina. 
 

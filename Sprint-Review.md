@@ -15,8 +15,20 @@ Ik heb te horen gekregen dat ik een duidelijke presentatie heb gegeven en ze war
 ## Feedback Jesse: 
 Koen heeft uitgelegd hoe de website werkt en hoe hij de grafieken heeft gemaakt.
 Ook heeft hij uitgelegd hoe de code werkt.
- 
+
+Je hebt je website gepresenteerd aan de opdrachtgever. Je hebt duidelijk kunnen uitleggen wat je hebt gemaakt. Hoe belangrijke functies werken en hoe je hier bij bent gekomen. De opdrachtgever zei dat hij het erg goed vindt.
+
+Al met al is je presentatie duidelijk en je bent zelfverzekerd over je eindproduct. 
  
 Feedback van opdrachtgever:
 Hoe heb je de grafieken gemaakt. Koen: "Doormiddel van een canvas, via chart.js kan je de grafieken maken. Zo heb ik de data erin gezet en deze gemaakt"
 Ziet er goed uit. Fijn dat je de data hebt opgehaald.
+
+## Feedback Rukiya:
+
+Je hebt laten zien hoe ver je bent gekomen en wat je nog meer had willen doen.  Tijdens het presenteren was je uitleg erg duidelijk.  Je vertelde hoe je de grafieken hebt gemaakt en de data hebt opgehaald.  
+
+
+
+
+
